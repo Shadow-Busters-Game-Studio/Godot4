@@ -1,0 +1,117 @@
+[gd_scene load_steps=6 format=3 uid="uid://dts7wgxn4i3hc"]
+
+[ext_resource type="Script" uid="uid://f8pbf0dkp7er" path="res://Scripts/game_start.gd" id="1_m7e4r"]
+[ext_resource type="Texture2D" uid="uid://bbc20e5cbftxg" path="res://Free Sprites/Complete_UI_Book_Styles_Pack_Free_v1.0/01_TravelBookLite/Sprites/UI_TravelBook_BookPageLeft01a.png" id="2_6qh2r"]
+[ext_resource type="AudioStream" uid="uid://3kh7vwefa41b" path="res://Free Music/Tales From The Vienna Woods.mp3" id="4_m7e4r"]
+[ext_resource type="FontFile" uid="uid://c8c8yn1negmk6" path="res://Fonts/RobotoMono-Regular.ttf" id="4_p2qma"]
+[ext_resource type="Texture2D" uid="uid://dgkq76rsa0u8i" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa12.png" id="5_m7e4r"]
+
+[node name="GameStart" type="CanvasLayer"]
+script = ExtResource("1_m7e4r")
+
+[node name="MarginContainer4" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="MarginContainer4"]
+layout_mode = 2
+texture = ExtResource("2_6qh2r")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.44
+anchor_right = 0.5
+anchor_bottom = 0.44
+offset_left = -230.0
+offset_top = -104.8
+offset_right = 231.0
+offset_bottom = 86.2
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GameTitleLabel" type="Label" parent="MarginContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.984314, 0.886275, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.376471)
+theme_override_fonts/font = ExtResource("4_p2qma")
+theme_override_font_sizes/font_size = 64
+text = "Egg Defense"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer2" type="MarginContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -230.0
+offset_top = -45.0
+offset_right = 231.0
+offset_bottom = 78.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GameLabel" type="Label" parent="MarginContainer2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.984314, 0.886275, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.376471)
+theme_override_fonts/font = ExtResource("4_p2qma")
+theme_override_font_sizes/font_size = 31
+text = "Don't get cracked!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer3" type="MarginContainer" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -230.0
+offset_top = -93.0
+offset_right = 231.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="StartLabel" type="Label" parent="MarginContainer3"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.984314, 0.886275, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.376471)
+theme_override_fonts/font = ExtResource("4_p2qma")
+theme_override_font_sizes/font_size = 31
+text = "PRESS ENTER TO START"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BGM" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_m7e4r")
+volume_db = 3.748
+pitch_scale = 1.07
+autoplay = true
+parameters/looping = true
+
+[node name="Egg" type="MarginContainer" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -81.0
+offset_right = 481.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 8
+size_flags_vertical = 4
+theme_override_constants/margin_bottom = 20
+
+[node name="TextureRect" type="TextureRect" parent="Egg"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("5_m7e4r")
+stretch_mode = 5

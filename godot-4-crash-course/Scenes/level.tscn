@@ -1,0 +1,247 @@
+[gd_scene load_steps=17 format=3 uid="uid://banrfr2prtyv5"]
+
+[ext_resource type="Texture2D" uid="uid://bwoto5k8f604c" path="res://Free Sprites/Sprout Lands - Sprites - Basic pack/Tilesets/Water.png" id="1_6phgx"]
+[ext_resource type="Script" uid="uid://b5t85tw8od7ix" path="res://Scripts/level.gd" id="1_81xng"]
+[ext_resource type="Texture2D" uid="uid://dgkq76rsa0u8i" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa12.png" id="3_qxfql"]
+[ext_resource type="PackedScene" uid="uid://c64j6vb06eugx" path="res://Scenes/player.tscn" id="3_wqkje"]
+[ext_resource type="Texture2D" uid="uid://ct3cmu8216m4d" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa13.png" id="4_ha31o"]
+[ext_resource type="Texture2D" uid="uid://bp2q0fbaoh4ie" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa160.png" id="5_pa6b8"]
+[ext_resource type="Texture2D" uid="uid://bom8mkhnym4pb" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa179.png" id="6_crh0w"]
+[ext_resource type="Texture2D" uid="uid://dt73yo3rx3phr" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa376.png" id="7_c7le1"]
+[ext_resource type="Texture2D" uid="uid://dtq8n3h11kddm" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa683.png" id="8_2klc5"]
+[ext_resource type="Texture2D" uid="uid://bua2e7hedsscj" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa688.png" id="9_nngtn"]
+[ext_resource type="Texture2D" uid="uid://b1gwvw7h75py2" path="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/16x16/fa693.png" id="10_vofx3"]
+[ext_resource type="PackedScene" uid="uid://cmeetej3ccx0n" path="res://Scenes/game_ui.tscn" id="12_ha31o"]
+[ext_resource type="AudioStream" uid="uid://cdxhfprgjn13i" path="res://Free Music/Gymnopédie No.1.mp3" id="13_pa6b8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_00k4y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qxfql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ha31o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_pa6b8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_crh0w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_c7le1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2klc5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_nngtn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vofx3")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6phgx"]
+size = Vector2(110, 738)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_81xng"]
+size = Vector2(1501, 107)
+
+[node name="Level" type="Node2D"]
+script = ExtResource("1_81xng")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(21.651, 49.175)
+texture = ExtResource("1_6phgx")
+
+[node name="Junk" type="Node2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.377241
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D5" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D6" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D7" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D8" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D9" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D10" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D11" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D12" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D13" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D14" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D15" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D16" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D17" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.955875
+
+[node name="AnimatedSprite2D18" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D19" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D20" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D21" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D22" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D23" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D24" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D25" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D26" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D27" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D28" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D29" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D30" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D31" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="AnimatedSprite2D32" type="AnimatedSprite2D" parent="Junk"]
+sprite_frames = SubResource("SpriteFrames_00k4y")
+frame_progress = 0.341168
+
+[node name="Timers" type="Node" parent="."]
+
+[node name="MeteorTimer" type="Timer" parent="Timers"]
+wait_time = 0.231
+autostart = true
+
+[node name="IFrame" type="Timer" parent="Timers"]
+wait_time = 0.345
+one_shot = true
+
+[node name="Player" parent="." instance=ExtResource("3_wqkje")]
+position = Vector2(632, 512)
+
+[node name="Borders" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Borders"]
+collision_layer = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/StaticBody2D"]
+position = Vector2(1336, 361)
+shape = SubResource("RectangleShape2D_6phgx")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Borders/StaticBody2D"]
+position = Vector2(-55, 360)
+shape = SubResource("RectangleShape2D_6phgx")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Borders/StaticBody2D"]
+position = Vector2(642, -53)
+shape = SubResource("RectangleShape2D_81xng")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Borders/StaticBody2D"]
+position = Vector2(640, 773)
+shape = SubResource("RectangleShape2D_81xng")
+
+[node name="Meteors" type="Node2D" parent="."]
+
+[node name="Bullets" type="Node2D" parent="."]
+
+[node name="GameUI" parent="." instance=ExtResource("12_ha31o")]
+
+[node name="BMG" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("13_pa6b8")
+volume_db = 14.055
+pitch_scale = 0.35
+autoplay = true
+parameters/looping = true
+
+[connection signal="timeout" from="Timers/MeteorTimer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timers/IFrame" to="." method="_on_i_frame_timeout"]
+[connection signal="bullet" from="Player" to="." method="_on_player_bullet"]

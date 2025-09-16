@@ -1,0 +1,34 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cgkwrmy1p5oi1"
+path="res://.godot/imported/fb1907.png-2720c3bd5fa46ea6096ea41db23e036d.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Free Sprites/Free - Raven Fantasy Icons/Separated Files/32x32/fb1907.png"
+dest_files=["res://.godot/imported/fb1907.png-2720c3bd5fa46ea6096ea41db23e036d.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=false
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

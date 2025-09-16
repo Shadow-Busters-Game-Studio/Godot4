@@ -1,0 +1,63 @@
+[gd_scene load_steps=6 format=3 uid="uid://c64j6vb06eugx"]
+
+[ext_resource type="Script" uid="uid://8dkiksl3gkt1" path="res://Scripts/player.gd" id="1_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://ci12recaol78m" path="res://Free Sprites/Sprout Lands - Sprites - Basic pack/Objects/Egg_item.png" id="1_v0iea"]
+[ext_resource type="AudioStream" uid="uid://c1ssl87yfxgjn" path="res://Free SFX/DSGNImpt_EXPLOSION-Fire Hit_HY_PC-006.wav" id="3_6t5aa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cvnsp"]
+size = Vector2(67, 53)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_6t5aa"]
+lifetime_randomness = 0.26
+particle_flag_disable_z = true
+emission_shape = 6
+emission_ring_axis = Vector3(0, 0, 1)
+emission_ring_height = 0.0
+emission_ring_radius = 13.05
+emission_ring_inner_radius = 0.0
+emission_ring_cone_angle = 54.22
+angle_min = -132.4
+angle_max = 49.7
+angular_velocity_min = -413.79
+angular_velocity_max = 397.24
+gravity = Vector3(0, 98, 0)
+scale_max = 12.49
+
+[node name="Player" type="CharacterBody2D"]
+collision_mask = 6
+script = ExtResource("1_cvnsp")
+
+[node name="PlayerImage" type="Sprite2D" parent="."]
+texture_filter = 5
+position = Vector2(7.62939e-06, 1.18017e-05)
+scale = Vector2(6.6875, 6.6875)
+texture = ExtResource("1_v0iea")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 6.5)
+shape = SubResource("RectangleShape2D_cvnsp")
+
+[node name="BulletStartPosition" type="Marker2D" parent="."]
+position = Vector2(0, -45)
+
+[node name="BulletTimer" type="Timer" parent="."]
+wait_time = 0.182
+one_shot = true
+
+[node name="BulletSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_6t5aa")
+volume_db = -18.849
+pitch_scale = 2.03
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+modulate = Color(1, 0.698039, 0.317647, 0.537255)
+self_modulate = Color(1, 0.947141, 0.779524, 0.486275)
+position = Vector2(-1, 43)
+speed_scale = 5.52
+explosiveness = 0.14
+randomness = 0.08
+trail_lifetime = 0.01
+trail_sections = 14
+process_material = SubResource("ParticleProcessMaterial_6t5aa")
+
+[connection signal="timeout" from="BulletTimer" to="." method="_on_bullet_timer_timeout"]

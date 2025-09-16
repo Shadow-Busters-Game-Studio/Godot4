@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://cmj4t5vg6kvc6"]
+
+[ext_resource type="Script" uid="uid://cdsjxi40alkvy" path="res://Scripts/meteor.gd" id="1_wm1ig"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5civa"]
+radius = 9.0
+
+[node name="Meteor" type="Area2D"]
+collision_layer = 2
+collision_mask = 9
+script = ExtResource("1_wm1ig")
+
+[node name="MeteorImage" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(4.34375, 4.34375)
+
+[node name="MeteorCollision" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_5civa")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="collision" from="." to="." method="_on_collision"]

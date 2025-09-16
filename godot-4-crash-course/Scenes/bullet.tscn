@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://e5vdd4mlwewu"]
+
+[ext_resource type="Script" uid="uid://n1m8wuoj708e" path="res://Scripts/bullet.gd" id="1_oduel"]
+[ext_resource type="Texture2D" uid="uid://bo00rc0xqo86m" path="res://Free Sprites/Retro Inventory/Original/Settings_Cross01.png" id="1_xjght"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xjght"]
+radius = 4.39049
+
+[node name="Bullet" type="Area2D"]
+texture_filter = 1
+position = Vector2(1.90735e-06, -0.999998)
+scale = Vector2(2.0625, 2.0625)
+collision_layer = 8
+collision_mask = 2
+script = ExtResource("1_oduel")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_xjght")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_xjght")

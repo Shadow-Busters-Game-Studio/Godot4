@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3 uid="uid://cmeetej3ccx0n"]
+
+[ext_resource type="FontFile" uid="uid://c8c8yn1negmk6" path="res://Fonts/RobotoMono-Regular.ttf" id="1_bw2rt"]
+[ext_resource type="Script" uid="uid://cs3t6cuohl0io" path="res://Scripts/game_ui.gd" id="1_xjnnq"]
+
+[node name="GameUI" type="CanvasLayer" groups=["ui"]]
+script = ExtResource("1_xjnnq")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -38.5
+offset_right = 38.5
+offset_bottom = 48.0
+grow_horizontal = 2
+theme_override_constants/margin_top = 5
+
+[node name="Label" type="Label" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.0788113, 0.287987, 0.246594, 1)
+theme_override_colors/font_shadow_color = Color(0.816732, 0.749316, 0.743055, 1)
+theme_override_fonts/font = ExtResource("1_bw2rt")
+theme_override_font_sizes/font_size = 32
+text = "0123"
+
+[node name="MarginContainer2" type="MarginContainer" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 216.0
+grow_vertical = 0
+theme_override_constants/margin_left = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer2"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="ScoreTimer" type="Timer" parent="."]
+wait_time = 0.334
+autostart = true
+
+[connection signal="timeout" from="ScoreTimer" to="." method="_on_score_timer_timeout"]

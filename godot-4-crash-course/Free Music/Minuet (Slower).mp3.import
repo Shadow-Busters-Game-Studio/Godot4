@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://jupcbcxa6nd7"
+path="res://.godot/imported/Minuet (Slower).mp3-fce92a1228088ca652218bd0b96549bc.mp3str"
+
+[deps]
+
+source_file="res://Free Music/Minuet (Slower).mp3"
+dest_files=["res://.godot/imported/Minuet (Slower).mp3-fce92a1228088ca652218bd0b96549bc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
